@@ -98,6 +98,6 @@ entry_login_pass = Entry(root, width=30, show="*")
 entry_login_pass.pack()
 
 Button(root, text="Login", bg="green", fg="white", command=login).pack(pady=10)
-Button(root, text="Register", bg="blue", fg="white", command=open_register_window).pack()
+Button(root, text="Register", bg="purple", fg="white", command=open_register_window).pack()
 
 root.mainloop()
